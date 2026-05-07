@@ -1,0 +1,61 @@
+{
+  "name": "ZanaAI — Zana za AI kwa Kiswahili",
+  "short_name": "ZanaAI",
+  "description": "Zana 80+ za AI bure kwa Kiswahili. PDF, Picha, Uandishi, Tafsiri, Elimu, Afya, Kilimo na zaidi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A0F14",
+  "theme_color": "#1D9E75",
+  "orientation": "portrait-primary",
+  "lang": "sw",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "ZanaAI — AI kwa Kiswahili"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Uandishi wa AI",
+      "short_name": "Andika",
+      "description": "Anza kuandika moja kwa moja",
+      "url": "/?mode=uandishi",
+      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]
+    },
+    {
+      "name": "Tafsiri",
+      "short_name": "Tafsiri",
+      "description": "Tafsiri Kiswahili na Kiingereza",
+      "url": "/?mode=tafsiri",
+      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]
+    },
+    {
+      "name": "Zana za Kilimo",
+      "short_name": "Kilimo",
+      "description": "Ushauri wa mazao na magonjwa",
+      "url": "/?mode=kilimo",
+      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
